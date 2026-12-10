@@ -1,0 +1,15 @@
+{
+  "n_units": 4803,
+  "n_201": 4439,
+  "n_301": 364,
+  "bop_crime_2023": 4854,
+  "bop_crime_2024": 4624,
+  "bop_crime_2025": 4593,
+  "top10_threshold_250m_2025": 44.0,
+  "top10_count_250m_2025": 488,
+  "h3_total_cells": 771,
+  "h3_published_cells_ge3": 448,
+  "h3_suppressed_cells_lt3": 323,
+  "h3_parcels_covered_pct": 91.15,
+  "n_blocks_1km": 144
+}

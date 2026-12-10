@@ -1,0 +1,24 @@
+# Raw API downloads & internal coordinate files (never commit)
+project/data/raw/
+project/data/processed/parcel_features_internal.parquet
+project/data/processed/bop_crime_2023_2025_mi.parquet
+project/data/processed/crime_2025_clusters.parquet
+project/data/processed/dbscan_k15_distances.npy
+project/data/processed/rq2_oof_predictions.npz
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,162 @@
+{
+  "moran_global": {
+    "bop_250m_2025": {
+      "I": 0.9169,
+      "expected_I": -0.00021,
+      "z_sim": 135.61,
+      "p_sim": 0.001
+    },
+    "bop_150m_2025": {
+      "I": 0.7895,
+      "expected_I": -0.00021,
+      "z_sim": 118.32,
+      "p_sim": 0.001
+    },
+    "bop_400m_2025": {
+      "I": 0.9715,
+      "expected_I": -0.00021,
+      "z_sim": 143.97,
+      "p_sim": 0.001
+    },
+    "retail_fraud_250m_2025": {
+      "I": 0.7953,
+      "expected_I": -0.00021,
+      "z_sim": 115.35,
+      "p_sim": 0.001
+    },
+    "building_age": {
+      "I": 0.3119,
+      "expected_I": -0.00021,
+      "z_sim": 46.74,
+      "p_sim": 0.001
+    },
+    "dist_to_sfha_m": {
+      "I": 0.9784,
+      "expected_I": -0.00021,
+      "z_sim": 146.89,
+      "p_sim": 0.001
+    },
+    "dist_to_fire_station_m": {
+      "I": 0.9521,
+      "expected_I": -0.00021,
+      "z_sim": 145.63,
+      "p_sim": 0.001
+    },
+    "hydrants_150m": {
+      "I": 0.7705,
+      "expected_I": -0.00021,
+      "z_sim": 115.79,
+      "p_sim": 0.001
+    },
+    "log1p_bop_250m_2025": {
+      "I": 0.8554,
+      "expected_I": -0.00021,
+      "z_sim": 124.5,
+      "p_sim": 0.001
+    }
+  },
+  "lisa_parcel_counts": {
+    "NS": 2513,
+    "LL": 1679,
+    "HH": 593,
+    "LH": 16,
+    "HL": 2
+  },
+  "gstar_parcel_counts": {
+    "NS": 2505,
+    "Coldspot": 1691,
+    "Hotspot": 607
+  },
+  "variance_decomposition_zcta": {
+    "bop_250m_2025": {
+      "n": 4803,
+      "n_groups": 13,
+      "ss_total": 3546223.55,
+      "ss_between": 297976.93,
+      "ss_within": 3248246.62,
+      "pct_between": 8.4,
+      "pct_within": 91.6,
+      "eta_squared": 0.084,
+      "anova_f": 36.617,
+      "anova_p": 1.450788170629873e-82
+    },
+    "log1p_bop_250m_2025": {
+      "n": 4803,
+      "n_groups": 13,
+      "ss_total": 6498.13,
+      "ss_between": 790.27,
+      "ss_within": 5707.85,
+      "pct_between": 12.16,
+      "pct_within": 87.84,
+      "eta_squared": 0.1216,
+      "anova_f": 55.266,
+      "anova_p": 2.3797064271843986e-125
+    },
+    "bop_150m_2025": {
+      "n": 4803,
+      "n_groups": 13,
+      "ss_total": 813799.55,
+      "ss_between": 34116.77,
+      "ss_within": 779682.77,
+      "pct_between": 4.19,
+      "pct_within": 95.81,
+      "eta_squared": 0.0419,
+      "anova_f": 17.466,
+      "anova_p": 2.5557053304331946e-37
+    },
+    "bop_400m_2025": {
+      "n": 4803,
+      "n_groups": 13,
+      "ss_total": 14154817.93,
+      "ss_between": 1924350.19,
+      "ss_within": 12230467.75,
+      "pct_between": 13.6,
+      "pct_within": 86.4,
+      "eta_squared": 0.136,
+      "anova_f": 62.805,
+      "anova_p": 3.1850927866064076e-142
+    }
+  },
+  "dbscan_k15_dist_quantiles_m": {
+    "p50": 202.5,
+    "p75": 295.7,
+    "p80": 336.6,
+    "p85": 397.8,
+    "p90": 466.6,
+    "p95": 627.0
+  },
+  "dbscan_250m_min15": {
+    "n_points": 4593,
+    "n_clusters": 31,
+    "n_noise_points": 913,
+    "pct_points_clustered": 80.12,
+    "clusters_crossing_ge2_zctas": 8,
+    "pct_clusters_crossing_zctas": 25.8,
+    "zctas_containing_ge2_clusters": 9,
+    "max_clusters_in_single_zcta": 8,
+    "top_cluster_sizes": {
+      "3": 1072,
+      "2": 694,
+      "4": 671,
+      "0": 167,
+      "5": 138
+    }
+  },
+  "hdbscan_min25": {
+    "n_points": 4593,
+    "n_clusters": 52,
+    "n_noise_points": 1707,
+    "pct_points_clustered": 62.83,
+    "clusters_crossing_ge2_zctas": 12,
+    "pct_clusters_crossing_zctas": 23.1,
+    "zctas_containing_ge2_clusters": 9,
+    "max_clusters_in_single_zcta": 21,
+    "top_cluster_sizes": {
+      "31": 164,
+      "2": 147,
+      "41": 116,
+      "33": 111,
+      "36": 104
+    }
+  }
+}

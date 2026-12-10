@@ -1,0 +1,520 @@
+{
+  "strata_descriptive": {
+    "A/B (Graded)": {
+      "n_parcels": 306,
+      "pct_total": 6.4,
+      "mean_bop_250m_2025": 13.83,
+      "median_bop_250m_2025": 11.0,
+      "pct_top10_2025": 1.63,
+      "mean_building_age": 75.0,
+      "pct_sfha_or_zone_d": 0.33,
+      "median_dist_sfha_m": 897.9,
+      "median_dist_fire_m": 1038.7,
+      "mean_hydrants_150m": 5.85
+    },
+    "C/D (Graded)": {
+      "n_parcels": 1744,
+      "pct_total": 36.3,
+      "mean_bop_250m_2025": 14.32,
+      "median_bop_250m_2025": 10.0,
+      "pct_top10_2025": 3.56,
+      "mean_building_age": 79.0,
+      "pct_sfha_or_zone_d": 9.0,
+      "median_dist_sfha_m": 1195.3,
+      "median_dist_fire_m": 997.3,
+      "mean_hydrants_150m": 4.72
+    },
+    "Ungraded Industrial/Commercial": {
+      "n_parcels": 1937,
+      "pct_total": 40.3,
+      "mean_bop_250m_2025": 32.08,
+      "median_bop_250m_2025": 20.0,
+      "pct_top10_2025": 20.55,
+      "mean_building_age": 79.7,
+      "pct_sfha_or_zone_d": 23.8,
+      "median_dist_sfha_m": 647.8,
+      "median_dist_fire_m": 790.6,
+      "mean_hydrants_150m": 5.58
+    },
+    "Outside 1937 HOLC": {
+      "n_parcels": 816,
+      "pct_total": 17.0,
+      "mean_bop_250m_2025": 8.01,
+      "median_bop_250m_2025": 3.0,
+      "pct_top10_2025": 2.82,
+      "mean_building_age": 57.6,
+      "pct_sfha_or_zone_d": 2.33,
+      "median_dist_sfha_m": 859.8,
+      "median_dist_fire_m": 1462.8,
+      "mean_hydrants_150m": 3.59
+    }
+  },
+  "graded_n": 2050,
+  "graded_ab_n": 306,
+  "graded_cd_n": 1744,
+  "raw_top10_rate_ab": 0.0163,
+  "raw_top10_rate_cd": 0.0356,
+  "raw_di_favorable": 0.9805,
+  "mann_whitney_cd_vs_ab": {
+    "bop_250m_2025": {
+      "median_AB": 11.0,
+      "median_CD": 10.0,
+      "mean_AB": 13.83,
+      "mean_CD": 14.32,
+      "p_value": 0.8632314867758875
+    },
+    "bop_250m_2024": {
+      "median_AB": 10.0,
+      "median_CD": 12.0,
+      "mean_AB": 12.46,
+      "mean_CD": 14.9,
+      "p_value": 0.0006784169358001319
+    },
+    "building_age": {
+      "median_AB": 73.0,
+      "median_CD": 73.0,
+      "mean_AB": 75.0,
+      "mean_CD": 79.03,
+      "p_value": 0.24403315214145205
+    },
+    "dist_to_sfha_m": {
+      "median_AB": 897.93,
+      "median_CD": 1195.27,
+      "mean_AB": 930.19,
+      "mean_CD": 1144.54,
+      "p_value": 4.049659576260382e-09
+    },
+    "dist_to_fire_station_m": {
+      "median_AB": 1038.67,
+      "median_CD": 997.34,
+      "mean_AB": 1078.34,
+      "mean_CD": 1055.67,
+      "p_value": 0.13679634254502956
+    },
+    "hydrants_150m": {
+      "median_AB": 5.0,
+      "median_CD": 5.0,
+      "mean_AB": 5.85,
+      "mean_CD": 4.72,
+      "p_value": 1.4040626335975246e-08
+    },
+    "comm_parcels_250m": {
+      "median_AB": 23.0,
+      "median_CD": 18.0,
+      "mean_AB": 25.22,
+      "mean_CD": 22.0,
+      "p_value": 0.013904403047637941
+    },
+    "dist_to_downtown_m": {
+      "median_AB": 4231.88,
+      "median_CD": 2755.43,
+      "mean_AB": 4141.11,
+      "mean_CD": 3428.54,
+      "p_value": 7.25354086715789e-22
+    }
+  },
+  "ber_by_feature_group_spatial": {
+    "Full (Structural + 2024 Crime)": {
+      "LR": 0.4603,
+      "Linear SVM": 0.4598,
+      "GNB": 0.4191,
+      "Random Forest": 0.4132,
+      "min_BER": 0.4132
+    },
+    "Structural Only (No Crime)": {
+      "LR": 0.3871,
+      "Linear SVM": 0.3829,
+      "GNB": 0.4341,
+      "Random Forest": 0.401,
+      "min_BER": 0.3829
+    },
+    "Prior Crime Only (2024)": {
+      "LR": 0.5774,
+      "Linear SVM": 0.5777,
+      "GNB": 0.5254,
+      "Random Forest": 0.507,
+      "min_BER": 0.507
+    },
+    "Flood Hazard Only": {
+      "LR": 0.3676,
+      "Linear SVM": 0.3671,
+      "GNB": 0.4566,
+      "Random Forest": 0.427,
+      "min_BER": 0.3671
+    },
+    "Building & Parcel Only": {
+      "LR": 0.5064,
+      "Linear SVM": 0.5078,
+      "GNB": 0.4732,
+      "Random Forest": 0.411,
+      "min_BER": 0.411
+    },
+    "Fire Protection Only": {
+      "LR": 0.5177,
+      "Linear SVM": 0.5229,
+      "GNB": 0.4761,
+      "Random Forest": 0.5782,
+      "min_BER": 0.4761
+    },
+    "Urban Core / Density Only": {
+      "LR": 0.4472,
+      "Linear SVM": 0.4529,
+      "GNB": 0.3043,
+      "Random Forest": 0.381,
+      "min_BER": 0.3043
+    }
+  },
+  "ber_by_feature_group_random": {
+    "Full (Structural + 2024 Crime)": {
+      "LR": 0.2857,
+      "Linear SVM": 0.2887,
+      "GNB": 0.4251,
+      "Random Forest": 0.0943,
+      "min_BER": 0.0943
+    },
+    "Structural Only (No Crime)": {
+      "LR": 0.2997,
+      "Linear SVM": 0.2992,
+      "GNB": 0.4363,
+      "Random Forest": 0.1137,
+      "min_BER": 0.1137
+    },
+    "Prior Crime Only (2024)": {
+      "LR": 0.4539,
+      "Linear SVM": 0.4543,
+      "GNB": 0.4622,
+      "Random Forest": 0.2095,
+      "min_BER": 0.2095
+    },
+    "Flood Hazard Only": {
+      "LR": 0.3604,
+      "Linear SVM": 0.3558,
+      "GNB": 0.4566,
+      "Random Forest": 0.3215,
+      "min_BER": 0.3215
+    },
+    "Building & Parcel Only": {
+      "LR": 0.4424,
+      "Linear SVM": 0.443,
+      "GNB": 0.4745,
+      "Random Forest": 0.368,
+      "min_BER": 0.368
+    },
+    "Fire Protection Only": {
+      "LR": 0.4337,
+      "Linear SVM": 0.4331,
+      "GNB": 0.4585,
+      "Random Forest": 0.3446,
+      "min_BER": 0.3446
+    },
+    "Urban Core / Density Only": {
+      "LR": 0.342,
+      "Linear SVM": 0.3414,
+      "GNB": 0.2339,
+      "Random Forest": 0.157,
+      "min_BER": 0.157
+    }
+  },
+  "single_feature_ber_spatial": [
+    {
+      "feature": "dist_to_downtown_m",
+      "min_BER_spatial": 0.3041,
+      "LR_BER": 0.3563,
+      "GNB_BER": 0.3041
+    },
+    {
+      "feature": "dist_to_sfha_m",
+      "min_BER_spatial": 0.4054,
+      "LR_BER": 0.4054,
+      "GNB_BER": 0.4165
+    },
+    {
+      "feature": "comm_parcels_250m",
+      "min_BER_spatial": 0.4094,
+      "LR_BER": 0.4437,
+      "GNB_BER": 0.4094
+    },
+    {
+      "feature": "larceny_250m_2024",
+      "min_BER_spatial": 0.4143,
+      "LR_BER": 0.4143,
+      "GNB_BER": 0.4805
+    },
+    {
+      "feature": "building_age",
+      "min_BER_spatial": 0.4396,
+      "LR_BER": 0.474,
+      "GNB_BER": 0.4396
+    },
+    {
+      "feature": "hydrants_150m",
+      "min_BER_spatial": 0.4408,
+      "LR_BER": 0.4408,
+      "GNB_BER": 0.4596
+    },
+    {
+      "feature": "bop_250m_2024",
+      "min_BER_spatial": 0.4524,
+      "LR_BER": 0.4524,
+      "GNB_BER": 0.4691
+    },
+    {
+      "feature": "in_zone_d",
+      "min_BER_spatial": 0.4578,
+      "LR_BER": 0.4578,
+      "GNB_BER": 0.4578
+    },
+    {
+      "feature": "burglary_250m_2024",
+      "min_BER_spatial": 0.4701,
+      "LR_BER": 0.4883,
+      "GNB_BER": 0.4701
+    },
+    {
+      "feature": "is_industrial_301",
+      "min_BER_spatial": 0.4728,
+      "LR_BER": 0.4728,
+      "GNB_BER": 0.4728
+    },
+    {
+      "feature": "acreage",
+      "min_BER_spatial": 0.4834,
+      "LR_BER": 0.5621,
+      "GNB_BER": 0.4834
+    },
+    {
+      "feature": "vandalism_250m_2024",
+      "min_BER_spatial": 0.4835,
+      "LR_BER": 0.4835,
+      "GNB_BER": 0.552
+    },
+    {
+      "feature": "has_year_built",
+      "min_BER_spatial": 0.489,
+      "LR_BER": 0.489,
+      "GNB_BER": 0.489
+    },
+    {
+      "feature": "in_historic_district",
+      "min_BER_spatial": 0.4949,
+      "LR_BER": 0.4949,
+      "GNB_BER": 0.4949
+    },
+    {
+      "feature": "robbery_arson_250m_2024",
+      "min_BER_spatial": 0.496,
+      "LR_BER": 0.4973,
+      "GNB_BER": 0.4999
+    },
+    {
+      "feature": "in_sfha",
+      "min_BER_spatial": 0.4989,
+      "LR_BER": 0.4989,
+      "GNB_BER": 0.4989
+    },
+    {
+      "feature": "is_condo",
+      "min_BER_spatial": 0.4991,
+      "LR_BER": 0.4991,
+      "GNB_BER": 0.4991
+    },
+    {
+      "feature": "retail_fraud_250m_2024",
+      "min_BER_spatial": 0.5142,
+      "LR_BER": 0.5142,
+      "GNB_BER": 0.5285
+    },
+    {
+      "feature": "dist_to_fire_station_m",
+      "min_BER_spatial": 0.5719,
+      "LR_BER": 0.691,
+      "GNB_BER": 0.6625
+    }
+  ],
+  "geometric_repair_curve": {
+    "structural": [
+      {
+        "lambda": 0.0,
+        "holc_ber_lr": 0.403,
+        "holc_ber_svm": 0.4014,
+        "holc_ber_gnb": 0.3592,
+        "holc_min_ber": 0.3592,
+        "feldman_eps_thresh": 0.3891,
+        "risk_pr_auc": 0.1614,
+        "risk_roc_auc": 0.7594,
+        "risk_utility_1_minus_ber": 0.6566,
+        "pred_high_rate_AB": 0.0261,
+        "pred_high_rate_CD": 0.113,
+        "di_favorable": 0.9109,
+        "adverse_ratio_cd_over_ab": 4.32
+      },
+      {
+        "lambda": 0.2,
+        "holc_ber_lr": 0.5046,
+        "holc_ber_svm": 0.5017,
+        "holc_ber_gnb": 0.4277,
+        "holc_min_ber": 0.4277,
+        "feldman_eps_thresh": 0.3888,
+        "risk_pr_auc": 0.1758,
+        "risk_roc_auc": 0.7567,
+        "risk_utility_1_minus_ber": 0.6566,
+        "pred_high_rate_AB": 0.0425,
+        "pred_high_rate_CD": 0.1101,
+        "di_favorable": 0.9294,
+        "adverse_ratio_cd_over_ab": 2.59
+      },
+      {
+        "lambda": 0.4,
+        "holc_ber_lr": 0.6236,
+        "holc_ber_svm": 0.6227,
+        "holc_ber_gnb": 0.5112,
+        "holc_min_ber": 0.5112,
+        "feldman_eps_thresh": 0.3889,
+        "risk_pr_auc": 0.1737,
+        "risk_roc_auc": 0.7612,
+        "risk_utility_1_minus_ber": 0.6566,
+        "pred_high_rate_AB": 0.0359,
+        "pred_high_rate_CD": 0.1112,
+        "di_favorable": 0.9219,
+        "adverse_ratio_cd_over_ab": 3.09
+      },
+      {
+        "lambda": 0.6,
+        "holc_ber_lr": 0.676,
+        "holc_ber_svm": 0.6766,
+        "holc_ber_gnb": 0.5958,
+        "holc_min_ber": 0.5958,
+        "feldman_eps_thresh": 0.3884,
+        "risk_pr_auc": 0.1785,
+        "risk_roc_auc": 0.7713,
+        "risk_utility_1_minus_ber": 0.6412,
+        "pred_high_rate_AB": 0.0588,
+        "pred_high_rate_CD": 0.1072,
+        "di_favorable": 0.9486,
+        "adverse_ratio_cd_over_ab": 1.82
+      },
+      {
+        "lambda": 0.8,
+        "holc_ber_lr": 0.7098,
+        "holc_ber_svm": 0.7098,
+        "holc_ber_gnb": 0.6755,
+        "holc_min_ber": 0.6755,
+        "feldman_eps_thresh": 0.3882,
+        "risk_pr_auc": 0.1639,
+        "risk_roc_auc": 0.7524,
+        "risk_utility_1_minus_ber": 0.6335,
+        "pred_high_rate_AB": 0.0686,
+        "pred_high_rate_CD": 0.1055,
+        "di_favorable": 0.9604,
+        "adverse_ratio_cd_over_ab": 1.54
+      },
+      {
+        "lambda": 1.0,
+        "holc_ber_lr": 0.701,
+        "holc_ber_svm": 0.7013,
+        "holc_ber_gnb": 0.7076,
+        "holc_min_ber": 0.701,
+        "feldman_eps_thresh": 0.388,
+        "risk_pr_auc": 0.1868,
+        "risk_roc_auc": 0.7564,
+        "risk_utility_1_minus_ber": 0.6489,
+        "pred_high_rate_AB": 0.0752,
+        "pred_high_rate_CD": 0.1044,
+        "di_favorable": 0.9684,
+        "adverse_ratio_cd_over_ab": 1.39
+      }
+    ],
+    "full": [
+      {
+        "lambda": 0.0,
+        "holc_ber_lr": 0.5188,
+        "holc_ber_svm": 0.5206,
+        "holc_ber_gnb": 0.3778,
+        "holc_min_ber": 0.3778,
+        "feldman_eps_thresh": 0.3883,
+        "risk_pr_auc": 0.8671,
+        "risk_roc_auc": 0.9885,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.0621,
+        "pred_high_rate_CD": 0.1067,
+        "di_favorable": 0.9525,
+        "adverse_ratio_cd_over_ab": 1.72
+      },
+      {
+        "lambda": 0.2,
+        "holc_ber_lr": 0.5771,
+        "holc_ber_svm": 0.5684,
+        "holc_ber_gnb": 0.4485,
+        "holc_min_ber": 0.4485,
+        "feldman_eps_thresh": 0.3881,
+        "risk_pr_auc": 0.8862,
+        "risk_roc_auc": 0.9907,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.0719,
+        "pred_high_rate_CD": 0.1049,
+        "di_favorable": 0.9644,
+        "adverse_ratio_cd_over_ab": 1.46
+      },
+      {
+        "lambda": 0.4,
+        "holc_ber_lr": 0.6252,
+        "holc_ber_svm": 0.6188,
+        "holc_ber_gnb": 0.5619,
+        "holc_min_ber": 0.5619,
+        "feldman_eps_thresh": 0.388,
+        "risk_pr_auc": 0.8897,
+        "risk_roc_auc": 0.9901,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.0752,
+        "pred_high_rate_CD": 0.1044,
+        "di_favorable": 0.9684,
+        "adverse_ratio_cd_over_ab": 1.39
+      },
+      {
+        "lambda": 0.6,
+        "holc_ber_lr": 0.674,
+        "holc_ber_svm": 0.6742,
+        "holc_ber_gnb": 0.6577,
+        "holc_min_ber": 0.6577,
+        "feldman_eps_thresh": 0.388,
+        "risk_pr_auc": 0.8842,
+        "risk_roc_auc": 0.99,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.0784,
+        "pred_high_rate_CD": 0.1038,
+        "di_favorable": 0.9725,
+        "adverse_ratio_cd_over_ab": 1.32
+      },
+      {
+        "lambda": 0.8,
+        "holc_ber_lr": 0.7206,
+        "holc_ber_svm": 0.7223,
+        "holc_ber_gnb": 0.7093,
+        "holc_min_ber": 0.7093,
+        "feldman_eps_thresh": 0.388,
+        "risk_pr_auc": 0.8718,
+        "risk_roc_auc": 0.9899,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.0752,
+        "pred_high_rate_CD": 0.1044,
+        "di_favorable": 0.9684,
+        "adverse_ratio_cd_over_ab": 1.39
+      },
+      {
+        "lambda": 1.0,
+        "holc_ber_lr": 0.7124,
+        "holc_ber_svm": 0.7152,
+        "holc_ber_gnb": 0.6834,
+        "holc_min_ber": 0.6834,
+        "feldman_eps_thresh": 0.3878,
+        "risk_pr_auc": 0.8817,
+        "risk_roc_auc": 0.9912,
+        "risk_utility_1_minus_ber": 0.9575,
+        "pred_high_rate_AB": 0.085,
+        "pred_high_rate_CD": 0.1026,
+        "di_favorable": 0.9807,
+        "adverse_ratio_cd_over_ab": 1.21
+      }
+    ]
+  }
+}
